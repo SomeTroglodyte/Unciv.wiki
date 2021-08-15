@@ -6,9 +6,11 @@
 
 # Modding
 ## [Mods](./Mods)
-* [Making a new Civilization](./Making-a-new-Civilization)
-* [Creating a custom tileset](./Creating-a-custom-tileset)
-* <details><summary><a href="./JSON-files-for-mods">JSON files for mods</a></summary>
+<ul>
+<li><a href="wiki/./Mods">Mods</a></li>
+<li><a href="wiki/./Making-a-new-Civilization">Making a new Civilization</a></li>
+<li><a href="wiki/./Creating-a-custom-tileset">Creating a custom tileset</a></li>
+<li><details><summary><a href="./JSON-files-for-mods">JSON files for mods</a></summary>
 
     * [General Overview of JSON files](#general-overview-of-json-files)
     * [Civilization-related JSON files](./Civilization-related-JSON-files)
@@ -37,9 +39,9 @@
     * [Stats](./Map-related-JSON-files#stats)
     * [Sounds](./Unit-related-JSON-files#sounds)
     * [Civilopedia text](./Miscellaneous-JSON-files#civilopedia-text)
-</details>
-
-* [Uniques](./Uniques)
+</details></li>
+<li><a href="wiki/./Uniques">Uniques</a></li>
+</ul>
 
 # Development
 * [Getting Started](./Getting-Started)
