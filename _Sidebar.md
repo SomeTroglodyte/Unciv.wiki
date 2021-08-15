@@ -5,7 +5,7 @@
 # [Translating](./Translating)
 
 # Modding
-## [Mods](./Mods)
+* [Mods](./Mods)
 * [Making a new Civilization](./Making-a-new-Civilization)
 * [Creating a custom tileset](./Creating-a-custom-tileset)
 * [JSON files for mods](./JSON-files-for-mods)
