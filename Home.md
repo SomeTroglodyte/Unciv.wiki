@@ -1,1 +1,3 @@
-Welcome to the Unciv wiki!
+<script>
+    window.location = "https://yairm210.github.io/Unciv/";
+</script>
